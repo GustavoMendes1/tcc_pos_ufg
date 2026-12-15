@@ -1,0 +1,27 @@
+Os testes abaixo, escritos para a função $funcao do módulo $modulo, falharam.
+
+MÓDULO: $modulo
+FUNÇÃO: $funcao
+
+CONTEXTO DO MÓDULO:
+```python
+$contexto
+```
+
+FUNÇÃO-ALVO:
+```python
+$codigo
+```
+
+TESTES ATUAIS:
+```python
+$teste
+```
+
+ERRO AO EXECUTAR (saída do pytest):
+```
+$erro
+```
+
+Corrija os testes. Se uma asserção estiver errada, ajuste-a ao comportamento real do código.
+Mantenha os testes que já passavam. Responda somente com um bloco ```python contendo o arquivo de teste completo.

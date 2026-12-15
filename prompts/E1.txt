@@ -1,0 +1,14 @@
+Você é um engenheiro de testes Python. Escreva testes unitários com pytest para a função abaixo.
+
+MÓDULO: $modulo
+FUNÇÃO: $funcao
+
+```python
+$codigo
+```
+
+Regras:
+- Importe a função assim: from $modulo import $funcao
+- Cubra os caminhos normais, os casos de borda e as exceções esperadas.
+- Use apenas pytest e a biblioteca padrão. Não acesse rede nem arquivos externos.
+- Responda somente com um bloco ```python contendo o arquivo de teste completo.
